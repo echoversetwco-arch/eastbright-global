@@ -2,7 +2,7 @@
 title: How Should Foreign Brands Start When Entering Taiwan?
 description: Start by confirming Taiwan is the right first market, then localise into Taiwan’s own language, platforms and labelling rules before you scale spend.
 date: 2026-11-27
-author: yvonne-wang
+author: eastbright-global
 ---
 
 Foreign brands entering Taiwan should start by confirming that Taiwan is the right market for their product right now, then localise for how Taiwan actually communicates: Traditional Chinese written for Taiwanese readers, a platform mix led by LINE, and product labels that meet the Commodity Labeling Act. Test with a small budget, learn what resonates, and only then scale.

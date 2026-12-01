@@ -2,7 +2,7 @@
 title: AI Makes Marketing Output Cheap. Why Does Judgement Become More Valuable?
 description: When every team can produce ten creative versions a day, the bottleneck moves from production to deciding which version to run. Here is how marketing teams keep judgement strong.
 date: 2026-11-27
-author: yvonne-wang
+author: eastbright-global
 ---
 
 AI makes marketing output cheap because a team can now produce ten creative versions in the time one used to take. Judgement becomes more valuable because the bottleneck moves from making content to deciding which content is on-brand, accurate and worth running. Teams that keep people at those decision points get more from AI than teams that simply produce more.

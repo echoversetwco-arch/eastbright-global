@@ -2,7 +2,7 @@
 title: Going Global: Which Asian Market Should a Brand Enter First?
 description: The right first market in Asia is the one where demand, price, channels and your ability to operate line up, not the biggest one. Here is how to rank the options.
 date: 2026-11-27
-author: yvonne-wang
+author: eastbright-global
 ---
 
 A brand going global should enter first the Asian market where four things line up: proven demand for its category, a price that still works after import costs, channels it can reach with confidence, and a team that can operate in that market’s time zone and language. Market size matters less than fit. Choosing the wrong order means strong execution only amplifies the mistake faster.

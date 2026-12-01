@@ -2,7 +2,7 @@
 title: Cross-Border Marketing: What Carries Over to a New Market, and What Must Be Rebuilt?
 description: A product’s value proposition usually carries over between markets; its messaging, channels and creators almost always need rebuilding. Here is where the line sits.
 date: 2026-11-27
-author: yvonne-wang
+author: eastbright-global
 ---
 
 In cross-border marketing, a product’s value proposition and core brand identity usually carry over to a new market, while its messaging, channel mix, creator partners and local compliance almost always need to be rebuilt. Knowing where that line sits is the most cost-effective step in cross-border marketing: it stops brands from rebuilding what already works and from copying what will not.

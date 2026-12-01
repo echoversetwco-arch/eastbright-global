@@ -2,7 +2,7 @@
 title: How Is Entering Hong Kong and Macau Different from Entering Taiwan?
 description: Hong Kong, Macau and Taiwan all use Traditional Chinese, but they differ in official languages, platforms and market size. Here is what changes for brands.
 date: 2026-11-27
-author: yvonne-wang
+author: eastbright-global
 ---
 
 Entering Hong Kong and Macau differs from entering Taiwan in three main ways: Hong Kong and Macau each have a second official language (English in Hong Kong, Portuguese in Macau), Hong Kong’s platform mix centres on WhatsApp and WeChat rather than LINE, and both markets are far smaller than Taiwan. All three use Traditional Chinese, but messaging and channel plans that work in Taiwan usually need recalibrating for Hong Kong and Macau.
